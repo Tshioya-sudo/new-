@@ -1,0 +1,18 @@
+{
+  "bankroll": {
+    "initial_amount": 10000,
+    "current_amount": 10000,
+    "last_updated": null
+  },
+  "statistics": {
+    "total_bets": 0,
+    "wins": 0,
+    "losses": 0,
+    "ken_count": 0,
+    "total_wagered": 0,
+    "total_returned": 0,
+    "roi_percentage": 0.0
+  },
+  "bet_history": [],
+  "learning_logs": []
+}
